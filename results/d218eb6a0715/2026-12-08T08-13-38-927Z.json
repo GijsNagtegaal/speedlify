@@ -1,0 +1,309 @@
+{
+  "url": "https://deft-gelato-10245c.netlify.app/",
+  "name": "Angular",
+  "group": "example",
+  "groupName": "Example",
+  "timestamp": 1796717618927,
+  "date": "2026-12-08T08:13:38.927Z",
+  "runId": "2026-12-08T08-13-32-860Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 43250,
+  "error": null,
+  "variance": {
+    "min": 91,
+    "max": 100,
+    "spread": 9,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://deft-gelato-10245c.netlify.app/",
+    "finalUrl": "https://deft-gelato-10245c.netlify.app/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 82,
+      "agentic-browsing": 50
+    },
+    "timings": {
+      "fcp": 780,
+      "lcp": 780,
+      "si": 780,
+      "tbt": 0,
+      "tti": 780,
+      "cls": 0,
+      "ttfb": 616,
+      "maxPotentialFid": 39,
+      "serverResponseTime": 92,
+      "networkRtt": 0,
+      "networkServerLatency": 34.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 93.3,
+      "elementRenderDelay": 27.6
+    },
+    "weight": {
+      "total": 91567,
+      "requests": 5,
+      "mainDocument": 2432,
+      "byType": {
+        "total": {
+          "bytes": 87430,
+          "requests": 4
+        },
+        "script": {
+          "bytes": 82920,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 2432,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 1128,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 950,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 950,
+          "requests": 1
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 1,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 950,
+      "mainThreadMs": 0,
+      "top": [
+        {
+          "entity": "directus.app",
+          "bytes": 950,
+          "mainThreadMs": 0,
+          "byType": {
+            "other": 950
+          },
+          "typedBytes": 950
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 229.4,
+      "byGroup": {
+        "scriptEvaluation": 121.3,
+        "other": 77.3,
+        "styleLayout": 17.9,
+        "parseHTML": 4.8,
+        "paintCompositeRender": 3.2,
+        "garbageCollection": 2.5,
+        "scriptParseCompile": 2.4
+      },
+      "bootupMs": 112.4,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 56,
+      "depth": 11,
+      "maxChildren": 5
+    },
+    "waste": {
+      "unusedJsBytes": 27546,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 18,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 2,
+      "applicableCount": 8,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is not valid",
+          "weight": 1,
+          "nodes": 13
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 9
+    },
+    "environment": {
+      "lighthouseVersion": "13.6.0",
+      "benchmarkIndex": 2859.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-08T08:13:57.010Z",
+      "runtimeMs": 7267.4
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 619.5,
+    "elementRenderDelay": 0
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "angular",
+      "name": "Angular",
+      "icon": "Angular",
+      "version": "21.2.26",
+      "source": "dom",
+      "raw": "21.2.26"
+    },
+    "probe": {
+      "metas": [],
+      "marks": [
+        "angular"
+      ],
+      "markVersions": {
+        "angular": "21.2.26"
+      }
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "server": "Netlify",
+      "x-nf-request-id": "01M9ABFJ8N00R36MC1ZN51QWH5"
+    },
+    "violations": 1,
+    "passes": 93,
+    "incomplete": 0,
+    "violationRules": 1,
+    "version": "4.14.0",
+    "top": [
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axe-puppeteer",
+        "samples": [
+          {
+            "selector": "html",
+            "snippet": "<html lang=\"en\" data-beasties-container=\"\">"
+          }
+        ]
+      }
+    ],
+    "error": null
+  },
+  "render": {
+    "samples": [
+      {
+        "hash": "c5ffdd795454",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "1",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200"
+        }
+      },
+      {
+        "hash": "c5ffdd795454",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200"
+        }
+      },
+      {
+        "hash": "c5ffdd795454",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200"
+        }
+      },
+      {
+        "hash": "c5ffdd795454",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200"
+        }
+      },
+      {
+        "hash": "c5ffdd795454",
+        "nonce": null,
+        "stamp": null,
+        "marks": [],
+        "headers": {
+          "age": "0",
+          "cache-status": "\"Netlify Edge\"; fwd=miss; fwd-status=200"
+        }
+      }
+    ]
+  },
+  "consecutiveFailures": 0
+}
